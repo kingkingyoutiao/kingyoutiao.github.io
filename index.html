@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        body {
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 0 25px;
+            font-family: Arial, "Microsoft YaHei", sans-serif;
+            color: #333;
+            line-height: 1.8;
+            background: #fff;
+        }
+
+        h1 { font-size: 32px; }
+        h2 {
+            margin-top: 35px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        a {
+            color: #2674b8;
+            text-decoration: none;
+        }
+
+        a:hover { text-decoration: underline; }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        @media(max-width: 600px) {
+            .profile { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+        <div>
+            <h1>你的姓名</h1>
+            <p>个人主页 | Personal Homepage</p>
+            <p>研究方向：人工智能、时间序列分析</p>
+            <p>邮箱：your-email@example.com</p>
+            <p>
+                <a href="https://github.com/">GitHub</a>
+                |
+                <a href="#">个人简历</a>
+            </p>
+        </div>
+    </div>
+
+    <h2>About Me</h2>
+    <p>
+        这里填写个人简介、教育经历、工作经历和研究方向。
+    </p>
+
+    <h2>Research Interests</h2>
+    <ul>
+        <li>Time Series Analysis</li>
+        <li>Anomaly Detection</li>
+        <li>Artificial Intelligence</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul>
+        <li>项目一：项目介绍及相关链接</li>
+        <li>项目二：项目介绍及相关链接</li>
+    </ul>
+
+    <h2>Publications</h2>
+    <ul>
+        <li>论文名称、作者、期刊、发表年份及 DOI</li>
+    </ul>
+
+    <h2>Hobbies</h2>
+    <p>Photography · Cycling · Music · Reading</p>
+
+    <footer>
+        <hr>
+        <p>© 2027 Your Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
